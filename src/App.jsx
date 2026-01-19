@@ -7,6 +7,8 @@ import Profile from "./components/Profile.jsx";
 import Projects from "./components/Projects.jsx";
 import Footer from "./components/Footer.jsx";
 import { LangContext } from "./context/LangContext.jsx";
+import ApiDemo from "./components/ApiDemo.jsx";
+
 
 export default function App() {
   const { isDark } = useContext(ThemeContext);
@@ -25,6 +27,7 @@ export default function App() {
       <Profile />
       <Projects />
       <Footer />
+      <ApiDemo />
     </div>
   );
 }

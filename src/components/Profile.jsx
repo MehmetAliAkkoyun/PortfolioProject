@@ -36,7 +36,7 @@ export default function Profile() {
               {profile?.aboutTitle}
             </h3>
 
-            <p className={["text-sm leading-6 max-w-[420px]", isDark ? "text-[#9AA0AA]" : "text-slate-500"].join(" ")}>
+            <p className={["text-sm leading-6 max-w-105", isDark ? "text-[#9AA0AA]" : "text-slate-500"].join(" ")}>
               {profile?.about}
             </p>
           </div>

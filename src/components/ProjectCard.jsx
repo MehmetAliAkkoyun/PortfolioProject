@@ -10,7 +10,7 @@ export default function ProjectCard({ project, t }) {
         <img
           src={project.image}
           alt={project.title}
-          className="h-[150px] w-full object-cover"
+          className="h-37.5 w-full object-cover"
         />
       </div>
 
